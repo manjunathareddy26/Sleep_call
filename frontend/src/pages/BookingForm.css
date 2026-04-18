@@ -1,0 +1,139 @@
+.booking-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+}
+
+.booking-box {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 700px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.booking-box h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.booking-subtitle {
+    text-align: center;
+    color: #999;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Tabs Styling */
+.booking-tabs ::global(.ant-tabs-nav) {
+    margin-bottom: 24px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.booking-tabs ::global(.ant-tabs-tab) {
+    font-size: 14px;
+    font-weight: 500;
+    padding: 12px 24px;
+}
+
+.booking-tabs ::global(.ant-tabs-tab-active) {
+    color: #667eea;
+}
+
+.booking-tabs ::global(.ant-tabs-ink-bar) {
+    background: #667eea;
+}
+
+/* Form Styling */
+.booking-form {
+    padding: 10px 0;
+}
+
+.form-description {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+    padding: 12px;
+    background: #f9f9f9;
+    border-left: 3px solid #667eea;
+    border-radius: 4px;
+}
+
+/* Pricing Info Section */
+.pricing-info {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+.pricing-info h3 {
+    margin-top: 0;
+    color: #333;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.pricing-info ::global(.ant-card) {
+    background: white;
+    border: 1px solid #e8e8e8;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pricing-info ::global(.ant-card:hover) {
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+    transform: translateY(-2px);
+}
+
+.pricing-info ::global(.ant-card h4) {
+    margin: 0 0 10px 0;
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.pricing-info ::global(.ant-card p) {
+    margin: 10px 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #667eea;
+}
+
+.pricing-info ::global(.ant-card small) {
+    color: #999;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .booking-box {
+        padding: 24px;
+    }
+
+    .booking-box h1 {
+        font-size: 24px;
+    }
+
+    .booking-tabs ::global(.ant-tabs-tab) {
+        padding: 12px 16px;
+        font-size: 12px;
+    }
+}
+
+.pricing-info li:before {
+    content: "✓ ";
+    color: #667eea;
+    font-weight: bold;
+    margin-right: 10px;
+}

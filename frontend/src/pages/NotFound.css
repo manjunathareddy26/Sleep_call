@@ -1,0 +1,47 @@
+.notfound-layout {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.notfound-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+:global(.notfound-content .ant-result) {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 60px;
+    border-radius: 12px;
+    color: white;
+}
+
+:global(.notfound-content .ant-result-title) {
+    color: white;
+    font-size: 32px;
+}
+
+:global(.notfound-content .ant-result-subtitle) {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+:global(.notfound-content .ant-result-extra) {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    :global(.notfound-content .ant-result) {
+        padding: 40px 20px;
+    }
+
+    :global(.notfound-content .ant-result-title) {
+        font-size: 24px;
+    }
+
+    :global(.notfound-content .ant-result-extra) {
+        flex-direction: column;
+    }
+}

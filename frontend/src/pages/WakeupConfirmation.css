@@ -1,0 +1,145 @@
+.wakeup-confirmation-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wakeup-card {
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    border: none;
+}
+
+.wakeup-card .ant-card-head {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px 12px 0 0;
+    border-bottom: none;
+}
+
+.wakeup-card .ant-card-head h2 {
+    color: white;
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.step-content {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.step-content h3 {
+    color: #1890ff;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.step-content p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.ant-steps {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.ant-steps-item-wait .ant-steps-item-title {
+    color: #d9d9d9;
+}
+
+.ant-form-item {
+    margin-bottom: 20px;
+}
+
+.ant-form-item-label > label {
+    font-weight: 600;
+    color: #1890ff;
+}
+
+.ant-input,
+.ant-input-textarea textarea {
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.ant-btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-color: #667eea;
+    border-radius: 6px;
+    font-size: 16px;
+    height: 40px;
+    font-weight: 600;
+}
+
+.ant-btn-primary:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #6a3f91 100%);
+    border-color: #5568d3;
+}
+
+.ant-card-type-inner {
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.ant-rate {
+    font-size: 40px;
+}
+
+.ant-rate-star {
+    margin: 0 8px;
+}
+
+@media (max-width: 768px) {
+    .wakeup-confirmation-container {
+        padding: 20px 10px;
+    }
+
+    .wakeup-card {
+        margin: 0 auto;
+    }
+
+    .step-content {
+        padding: 20px;
+    }
+
+    .ant-rate {
+        font-size: 32px;
+    }
+
+    .ant-rate-star {
+        margin: 0 4px;
+    }
+}
+
+/* Success styles */
+.step-content CheckCircleOutlined {
+    color: #52c41a;
+}
+
+.ant-divider {
+    margin: 20px 0;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.step-content {
+    animation: slideIn 0.3s ease-out;
+}

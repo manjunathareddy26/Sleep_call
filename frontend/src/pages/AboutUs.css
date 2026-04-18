@@ -1,0 +1,308 @@
+.about-layout {
+    min-height: 100vh;
+    background: #f5f7fa;
+}
+
+/* === Hero Section === */
+.about-hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 80px 20px;
+    color: white;
+    text-align: center;
+}
+
+.about-hero .hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-hero .hero-title {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.about-hero .hero-subtitle {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* === Mission & Vision === */
+.mission-section {
+    background: white;
+    padding: 60px 20px;
+}
+
+.mission-card,
+.vision-card {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+    padding: 40px;
+    border-radius: 12px;
+    border-left: 4px solid #667eea;
+}
+
+.vision-card {
+    border-left-color: #764ba2;
+}
+
+.mission-card h2,
+.vision-card h2 {
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.mission-card p,
+.vision-card p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* === Why Section === */
+.why-section {
+    background: #f5f7fa;
+    padding: 60px 20px;
+}
+
+.section-title {
+    font-size: 40px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #333;
+}
+
+.why-text p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.why-text p:last-child {
+    margin-bottom: 0;
+}
+
+.stats-card {
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.stat-number {
+    font-size: 32px;
+    font-weight: 700;
+    color: #667eea;
+    margin-bottom: 8px;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
+}
+
+/* === Values Section === */
+.values-section {
+    background: white;
+    padding: 60px 20px;
+}
+
+.value-card {
+    text-align: center;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    padding: 30px;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.value-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.value-icon {
+    font-size: 48px;
+    color: #667eea;
+    margin-bottom: 20px;
+}
+
+.value-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* === Timeline Section === */
+.timeline-section {
+    background: #f5f7fa;
+    padding: 60px 20px;
+}
+
+:global(.ant-timeline-item-content) {
+    font-size: 14px;
+}
+
+:global(.ant-timeline-item-label) {
+    font-weight: 600;
+    color: #667eea;
+}
+
+/* === Team Section === */
+.team-section {
+    background: white;
+    padding: 60px 20px;
+}
+
+.team-card {
+    text-align: center;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    padding: 30px;
+    transition: all 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.team-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin-top: 16px;
+}
+
+.team-role {
+    color: #667eea;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.team-bio {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 12px 0 0;
+}
+
+/* === CTA Section === */
+.cta-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+.cta-section h2 {
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+:global(.cta-section .ant-space) {
+    gap: 20px !important;
+}
+
+:global(.cta-section .ant-btn) {
+    font-weight: 600;
+}
+
+:global(.cta-section .ant-btn-primary) {
+    background: white;
+    color: #667eea;
+    border: none;
+}
+
+:global(.cta-section .ant-btn-primary:hover) {
+    background: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+/* === Footer === */
+.app-footer {
+    background: #1f1f1f;
+    color: #999;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.app-footer p {
+    margin: 0;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+    .about-hero .hero-title {
+        font-size: 32px;
+    }
+
+    .about-hero .hero-subtitle {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .mission-card,
+    .vision-card {
+        padding: 24px;
+    }
+
+    .cta-section h2 {
+        font-size: 28px;
+    }
+
+    .cta-section p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .about-hero {
+        padding: 40px 16px;
+    }
+
+    .about-hero .hero-title {
+        font-size: 24px;
+    }
+
+    .mission-section,
+    .why-section,
+    .values-section,
+    .timeline-section,
+    .team-section {
+        padding: 40px 16px;
+    }
+
+    .stat-number {
+        font-size: 24px;
+    }
+}

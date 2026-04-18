@@ -1,0 +1,318 @@
+.dashboard-layout {
+    min-height: calc(100vh - 64px);
+    background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+}
+
+.dashboard-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.dashboard-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    gap: 20px;
+}
+
+.dashboard-loading p {
+    font-size: 16px;
+    color: #666;
+}
+
+/* === Header Section === */
+.dashboard-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 40px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.15);
+    color: white;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.dashboard-header h1 {
+    margin: 0 0 8px 0;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.dashboard-header p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 16px;
+}
+
+.book-button {
+    background: white;
+    color: #667eea;
+    border: none;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.book-button:hover {
+    background: #f0f0f0;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* === Statistics Section === */
+.stats-section {
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+:global(.stat-card .ant-statistic) {
+    text-align: center;
+}
+
+:global(.stat-card .ant-statistic-title) {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+:global(.stat-card .ant-statistic-content-value) {
+    font-weight: 700;
+}
+
+/* === Profile Section === */
+.profile-section {
+    margin-bottom: 40px;
+}
+
+.profile-card,
+.tips-card {
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+}
+
+:global(.profile-card .ant-card-head),
+:global(.tips-card .ant-card-head) {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+:global(.profile-card .ant-card-head-title),
+:global(.tips-card .ant-card-head-title) {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.profile-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.profile-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.profile-label {
+    font-weight: 600;
+    color: #333;
+    min-width: 120px;
+}
+
+.profile-value {
+    color: #666;
+    flex: 1;
+    text-align: right;
+}
+
+.tip-item {
+    padding: 12px;
+    background: #f5f7fa;
+    border-radius: 8px;
+    border-left: 3px solid #667eea;
+}
+
+.tip-item p {
+    margin: 0;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* === Bookings Card === */
+.bookings-card {
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+:global(.bookings-card .ant-card-head) {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+:global(.bookings-card .ant-card-head-title) {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.bookings-table {
+    font-size: 14px;
+}
+
+:global(.bookings-table .ant-table) {
+    background: transparent;
+}
+
+:global(.bookings-table .ant-table-thead > tr > th) {
+    background: transparent;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+:global(.bookings-table .ant-table-tbody > tr > td) {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+:global(.bookings-table .ant-table-tbody > tr:hover > td) {
+    background: #fafafa;
+}
+
+:global(.bookings-table .ant-btn-sm) {
+    height: 28px;
+    font-size: 12px;
+}
+
+/* === Modal === */
+:global(.dashboard-container .ant-modal-header) {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+:global(.dashboard-container .ant-modal-title) {
+    font-weight: 600;
+}
+
+/* === Responsive === */
+@media (max-width: 1200px) {
+    .dashboard-container {
+        padding: 30px 16px;
+    }
+
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .book-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-header {
+        padding: 24px;
+        margin-bottom: 24px;
+    }
+
+    .header-content {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .dashboard-header h1 {
+        font-size: 24px;
+    }
+
+    .dashboard-header p {
+        font-size: 14px;
+    }
+
+    .book-button {
+        width: 100%;
+    }
+
+    .stats-section {
+        margin-bottom: 24px;
+    }
+
+    .profile-section {
+        margin-bottom: 24px;
+    }
+
+    .profile-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .profile-value {
+        text-align: left;
+        width: 100%;
+    }
+
+    :global(.bookings-table .ant-table-wrapper) {
+        font-size: 12px;
+    }
+
+    :global(.bookings-table .ant-table-thead > tr > th) {
+        padding: 12px 8px !important;
+    }
+
+    :global(.bookings-table .ant-table-tbody > tr > td) {
+        padding: 12px 8px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .dashboard-container {
+        padding: 20px 12px;
+    }
+
+    .dashboard-header {
+        padding: 16px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 20px;
+    }
+
+    .stats-section {
+        margin-bottom: 16px;
+    }
+
+    .profile-label {
+        min-width: 100px;
+        font-size: 14px;
+    }
+
+    .tip-item {
+        padding: 10px;
+    }
+
+    .tip-item p {
+        font-size: 13px;
+    }
+}
